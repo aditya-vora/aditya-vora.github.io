@@ -34,7 +34,7 @@ nav: false
 </div>
 
 <details class="past-work-experiences">
-<summary>Past Work experiences</summary>
+<summary>Past Work Experience</summary>
 <div class="past-work-content">
 <div style="display: flex; gap: 16px; align-items: flex-start; margin: 1.5rem 0;">
 	<a href="https://www.honeywell.com" target="_blank" rel="noopener" style="flex: 0 0 80px; text-align: center;">
