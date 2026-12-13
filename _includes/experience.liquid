@@ -1,5 +1,7 @@
 <div class="experience-list">
+  {% assign past_work = '' %}
   {% for job in site.data.experience %}
+    {% capture job_content %}
     <div class="experience-item">
       <div class="row">
         {% if job.logo %}
@@ -37,5 +39,17 @@
         </div>
       </div>
     </div>
+    {% endcapture %}
+    {% if job.past_work %}
+      {% assign past_work = past_work | append: job_content %}
+    {% else %}
+      {{ job_content }}
+    {% endif %}
   {% endfor %}
+  {% if past_work != '' %}
+    <details class="past-work-experiences">
+      <summary>Past Work experiences</summary>
+      <div class="past-work-content">{{ past_work }}</div>
+    </details>
+  {% endif %}
 </div>

@@ -44,6 +44,7 @@
 
 - position: Senior Data Scientist
   company: Honeywell
+  past_work: true
   location: Bengaluru, KA, India
   start_date: 2018/12
   end_date: 2020/12
@@ -52,6 +53,7 @@
 
 - position: Software Engineer (Computer Vision)
   company: Johnson Controls
+  past_work: true
   location: Bengaluru, KA, India
   start_date: 2017/07
   end_date: 2018/11

@@ -33,6 +33,9 @@ nav: false
 	</div>
 </div>
 
+<details class="past-work-experiences">
+<summary>Past Work experiences</summary>
+<div class="past-work-content">
 <div style="display: flex; gap: 16px; align-items: flex-start; margin: 1.5rem 0;">
 	<a href="https://www.honeywell.com" target="_blank" rel="noopener" style="flex: 0 0 80px; text-align: center;">
 		<img src="/assets/img/logos/honeywell.jpg" alt="Honeywell logo" width="80">
@@ -58,3 +61,5 @@ nav: false
 		</ul>
 	</div>
 </div>
+</div>
+</details>

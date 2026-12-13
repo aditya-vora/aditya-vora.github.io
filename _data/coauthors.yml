@@ -7,7 +7,7 @@
     url: https://kwang-ether.github.io/
 
 "zhang":
-  - firstname: ["Richard", "Hao","H."]
+  - firstname: ["Richard", "Hao", "Hao (Richard)", "H."]
     url: https://www.cs.sfu.ca/~haoz/
   
 "ji":
@@ -28,6 +28,10 @@
 "tagliasacchi":
   - firstname: ["Andrea", "A."]
     url: https://theialab.ca/
+
+"govindarajan":
+  - firstname: ["Shrisudhan", "S."]
+    url: https://shrisudhan.github.io/
 
 "patil":
   - firstname: ["Akshay Gadi", "A. G."]

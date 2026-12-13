@@ -204,7 +204,7 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     <div class="periodical">
       {% if entrytype_text != "" %}
-        <span class="venue-badge">{{ entrytype | strip }}</span>{% if entryyear != "" %}, {{ entrymonth }}{{ entryyear }}{% endif %}
+        <span class="venue-badge">{{ entrytype | strip }}{% if entry.venue_year_in_badge == 'true' %}, {{ entry.year }}{% endif %}</span>{% if entryyear != "" and entry.venue_year_in_badge != 'true' %}, {{ entrymonth }}{{ entryyear }}{% endif %}
       {% else %}
         {{ entrymonth }}{{ entryyear | strip }}
       {% endif %}
@@ -232,6 +232,8 @@
       {% endif %}
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+      {% elsif entry.arxiv_coming_soon == 'true' %}
+        <button type="button" class="btn btn-sm z-depth-0" disabled>arXiv (coming soon)</button>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
@@ -267,6 +269,8 @@
       {% endif %}
       {% if entry.code %}
         <a href="{{ entry.code }}" class="btn btn-sm z-depth-0" role="button">Code</a>
+      {% elsif entry.code_coming_soon == 'true' %}
+        <button type="button" class="btn btn-sm z-depth-0" disabled>Code (coming soon)</button>
       {% endif %}
       {% if entry.poster %}
         {% if entry.poster contains '://' %}

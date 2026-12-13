@@ -933,7 +933,8 @@ $publication-preview-width: 280px;
       }
 
       .links {
-        a.btn {
+        a.btn,
+        button.btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);
           padding-left: 1rem;
@@ -942,9 +943,13 @@ $publication-preview-width: 280px;
           padding-bottom: 0.25rem;
           margin-left: 0;
 
-          &:hover {
+          &:hover:not(:disabled) {
             color: var(--global-theme-color);
             border-color: var(--global-theme-color);
+          }
+
+          &:disabled {
+            opacity: 1;
           }
         }
         a.award.btn {
@@ -1027,7 +1032,8 @@ html[data-theme="dark"] {
   .publications ol.bibliography li:has(.bib-entry.first-author) .title,
   .publications ol.bibliography li:has(.bib-entry.first-author) .author,
   .publications ol.bibliography li:has(.bib-entry.first-author) .periodical,
-  .publications ol.bibliography li:has(.bib-entry.first-author) .links a.btn {
+  .publications ol.bibliography li:has(.bib-entry.first-author) .links a.btn,
+  .publications ol.bibliography li:has(.bib-entry.first-author) .links button.btn {
     color: #000000 !important;
   }
 }

@@ -58,6 +58,55 @@ body.sticky-bottom-footer {
   margin-bottom: 1.5rem;
 }
 
+.past-work-experiences {
+  margin-top: 1.5rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  overflow: hidden;
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      width: 0.5rem;
+      height: 0.5rem;
+      margin-left: 1rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+      transition: transform 0.2s ease;
+    }
+
+    &:hover {
+      background: var(--global-code-bg-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: -3px;
+    }
+  }
+
+  &[open] > summary::after {
+    transform: rotate(225deg);
+  }
+
+  .past-work-content {
+    padding: 0.5rem 1rem 1rem;
+  }
+}
+
 .experience-item {
   margin-bottom: 1.25rem;
 
