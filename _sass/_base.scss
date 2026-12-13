@@ -198,6 +198,19 @@ ul.task-list input[type="checkbox"] {
 .profile {
   width: 100%;
 
+  figure {
+    overflow: hidden;
+    border-radius: 50%;
+  }
+
+  img {
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: left center;
+    transform: scale(1.25);
+    transform-origin: 25% 50%;
+  }
+
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
@@ -219,6 +232,39 @@ ul.task-list input[type="checkbox"] {
 }
 
 @media (min-width: 576px) {
+  .about-intro {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 3.5rem;
+
+    .about-biography {
+      flex: 1;
+      min-width: 0;
+      order: -1;
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    .profile {
+      position: relative;
+      flex: 0 0 30%;
+      margin: 0;
+
+      figure {
+        margin-bottom: 0;
+      }
+
+      .more-info {
+        position: absolute;
+        top: 100%;
+        width: 100%;
+      }
+    }
+  }
+
   .profile {
     width: 30%;
 

@@ -6,7 +6,7 @@ subtitle: <a href='https://gruvi.cs.sfu.ca/'>GrUVi Lab</a>. Simon Fraser Univers
 
 profile:
   align: right
-  image: IMG_1615.JPG
+  image: profile-photo.png
   image_circular: true # crops the image to make it circular
   more_info: aditya underscore vora at sfu dot ca
 
